@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花网址_精选上网导航_安全便捷网址收藏</title>
+<meta name="description" content="豆花网址是简洁实用的中文上网导航，收录常用分类与优质站点，提供安全网址收藏、快速检索与每日精选推荐，让上网更高效。">
+<meta name="keywords" content="豆花网址,网址导航,上网导航,网址收藏,常用网站">
+<link rel="canonical" href="https://www.douhuawangzhi.example/">
+<meta property="og:title" content="豆花网址_精选上网导航_安全便捷网址收藏">
+<meta property="og:description" content="豆花网址是简洁实用的中文上网导航，收录常用分类与优质站点，让上网更高效。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1f4f68;
+  --brand-soft:#e8f2f6;
+  --accent:#e0783a;
+  --accent-soft:#fdf0e7;
+  --ink:#1c2530;
+  --ink-soft:#54626f;
+  --line:#dde5ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,79,104,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex:none;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#fff 0 18%,var(--accent) 19% 45%,var(--brand) 46% 100%);
+  box-shadow:0 3px 10px rgba(47,111,143,.35);
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;
+  font-size:.95rem;font-weight:700;padding:.45rem .8rem;cursor:pointer;
+}
+.nav{display:flex;gap:.35rem;margin-left:auto;align-items:center}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#3d8ba8);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-14vw;width:38vw;height:38vw;
+  border-radius:50%;background:rgba(255,255,255,.09);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.1rem;line-height:1.3;margin:0 0 .8rem;letter-spacing:.01em}
+.hero p{margin:0 0 1.4rem;color:#e6f2f7;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.hero-tags span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.search-box{
+  display:flex;background:#fff;border-radius:999px;padding:.35rem;box-shadow:var(--shadow);
+  max-width:32rem;
+}
+.search-box input{
+  flex:1;border:0;background:transparent;padding:.6rem 1rem;font-size:1rem;color:var(--ink);
+  min-width:0;outline:none;
+}
+.search-box button{
+  background:var(--accent);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.4rem;font-size:.95rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:#c9642a}
+.search-hint{font-size:.85rem;color:#cfe4ee;margin-top:.6rem}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff;font-weight:700}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-card li{display:flex;justify-content:space-between;font-size:.9rem;color:#e6f2f7;border-bottom:1px dashed rgba(255,255,255,.22);padding-bottom:.45rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#fff;font-weight:600}
+
+/* section base */
+section{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:1.55rem;margin:0 0 .55rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-soft)}
+
+/* category grid */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.cat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;display:flex;flex-direction:column;gap:.35rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.cat-card:hover,.cat-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.cat-card h3{margin:0;font-size:1rem}
+.cat-card p{margin:0;font-size:.86rem;color:var(--ink-soft);line-height:1.6}
+.cat-card .count{font-size:.78rem;color:var(--brand);font-weight:700}
+
+/* recommendations */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.site-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.site-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.site-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.site-top{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:2.6rem;height:2.6rem;border-radius:12px;flex:none;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:.95rem;background:var(--brand);
+}
+.avatar.a2{background:#3d8ba8}.avatar.a3{background:var(--accent)}
+.avatar.a4{background:#5a7d5a}.avatar.a5{background:#7a6bb0}.avatar.a6{background:#b06b7a}
+.site-top h3{margin:0;font-size:1rem}
+.site-top .host{font-size:.8rem;color:var(--ink-soft)}
+.site-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.site-tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.site-tags span{font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .55rem;border-radius:6px}
+.site-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.site-actions button{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .5rem;font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.site-actions button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.site-actions button.liked{background:var(--accent-soft);border-color:var(--accent);color:#b2541c}
+.site-actions button.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-tip{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center;color:var(--ink-soft)}
+.empty-tip.show{display:block}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.feature{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.feature img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.feature body,.feature .feature-body{padding:1.1rem}
+.feature h3{margin:.8rem 0 .4rem;font-size:1.15rem}
+.feature p{margin:0 0 .7rem;font-size:.93rem;color:var(--ink-soft)}
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:.2s;
+}
+.news-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;flex:none;padding-top:.2rem}
+.news-item div{min-width:0}
+.news-item h3{margin:0 0 .2rem;font-size:.98rem}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+
+/* about / stats */
+.about-panel{
+  background:linear-gradient(135deg,#ffffff,#eaf3f7);
+  border:1px solid var(--line);border-radius:20px;padding:2rem;
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.about-panel h2{font-size:1.5rem;margin:0 0 .8rem}
+.about-panel p{color:var(--ink-soft);margin:0 0 .9rem}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;flex:none}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:20rem;padding:0 1.1rem 1.1rem}
+
+/* cta */
+.cta{
+  background:var(--brand-deep);color:#fff;border-radius:20px;padding:2rem;
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0;font-size:1.35rem}
+.cta p{margin:.3rem 0 0;color:#cfe4ee;font-size:.92rem}
+.cta-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.btn{
+  border:0;border-radius:999px;padding:.7rem 1.3rem;font-size:.93rem;font-weight:700;cursor:pointer;transition:.2s;
+  background:var(--accent);color:#fff;
+}
+.btn:hover{background:#c9642a}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+.site-footer{background:#16222c;color:#b9c9d4;padding:2.4rem 0 1.2rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;line-height:1.7}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9c9d4;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#8fa3b1}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1c2530;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* media */
+@media (max-width:1024px){
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+  .site-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero h1{font-size:1.85rem}
+  .news-grid{grid-template-columns:1fr}
+  .about-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .site-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero h1{font-size:1.6rem}
+  .about-panel{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .cat-grid{grid-template-columns:1fr}
+  .search-box{border-radius:16px;flex-wrap:wrap}
+  .search-box input{width:100%}
+  .search-box button{width:100%;border-radius:12px}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆花网址",
+  "url":"https://www.douhuawangzhi.example/",
+  "description":"豆花网址是简洁实用的中文上网导航，收录常用分类与优质站点，支持网址收藏与快速检索。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.douhuawangzhi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"豆花网址",
+  "url":"https://www.douhuawangzhi.example/",
+  "logo":"https://www.douhuawangzhi.example/logo.png",
+  "sameAs":["https://www.douhuawangzhi.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark" aria-hidden="true"></span>豆花网址</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#categories">分类导航</a>
+      <a href="#recommend">每日精选</a>
+      <a href="#news">导航资讯</a>
+      <a href="#about">关于豆花</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>豆花网址：简洁可靠的中文上网导航</h1>
+        <p>把常用站点收纳进一张清爽的目录里。豆花网址按生活、学习、工具与资讯分类整理优质入口，支持一键收藏与快速检索，让每次上网都少绕几步路。</p>
+        <div class="hero-tags">
+          <span>常用网站归类</span><span>网址收藏</span><span>快速检索</span><span>每日更新</span>
+        </div>
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false">
+          <label for="siteSearch" class="skip">搜索站点</label>
+          <input id="siteSearch" type="search" placeholder="输入站点名称或关键词，如：文档、地图、天气" autocomplete="off">
+          <button type="submit">立即检索</button>
+        </form>
+        <p class="search-hint" id="searchHint">已收录 186 个常用入口，输入关键词即可在下方筛选。</p>
+      </div>
+      <aside class="hero-card" aria-label="今日导航速览">
+        <h2>今日导航速览</h2>
+        <ul>
+          <li><span>生活服务</span><b>46 个入口</b></li>
+          <li><span>学习办公</span><b>38 个入口</b></li>
+          <li><span>设计创意</span><b>27 个入口</b></li>
+          <li><span>资讯阅读</span><b>41 个入口</b></li>
+          <li><span>常用工具</span><b>34 个入口</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CATEGORIES</span>
+        <h2>按使用场景整理的导航分类</h2>
+        <p>豆花网址把零散的书签重新归位：按每天真实的使用场景划分入口，让找网站像翻目录一样直觉。以下分类会随收录情况持续调整。</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <h3>生活服务</h3>
+          <p>出行购票、地图导航、天气查询、医疗挂号等日常高频入口集中在这里。</p>
+          <span class="count">46 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>学习办公</h3>
+          <p>在线文档、课程平台、电子图书馆与协作工具，适合学生与职场人收藏。</p>
+          <span class="count">38 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>设计创意</h3>
+          <p>素材图库、配色工具、字体查询与灵感网站，创作前先在这里逛一圈。</p>
+          <span class="count">27 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>资讯阅读</h3>
+          <p>新闻聚合、行业观察、深度专栏与读书频道，帮助你保持信息对称。</p>
+          <span class="count">41 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>常用工具</h3>
+          <p>压缩转换、二维码、时间换算、文本处理等小工具，用一次就想收藏。</p>
+          <span class="count">34 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>影音娱乐</h3>
+          <p>正版影视、音乐电台与播客平台，按内容类型清晰分组，减少无效跳转。</p>
+          <span class="count">22 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>开发者</h3>
+          <p>文档手册、代码托管、接口调试与性能检测，技术同学的一站式快捷区。</p>
+          <span class="count">19 个入口</span>
+        </article>
+        <article class="cat-card">
+          <h3>城市本地</h3>
+          <p>政务办事、本地交通与生活缴费入口，按城市维度整理，查起来更快。</p>
+          <span class="count">17 个入口</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PICKS</span>
+        <h2>每日精选站点</h2>
+        <p>编辑每天从豆花网址目录里挑出几个稳定、干净的入口。点击标签可筛选，点赞与收藏都会即时记录在本地。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="办公">办公</button>
+        <button class="chip" data-filter="设计">设计</button>
+        <button class="chip" data-filter="工具">工具</button>
+        <button class="chip" data-filter="阅读">阅读</button>
+      </div>
+
+      <div class="site-grid" id="siteGrid">
+        <article class="site-card" data-tags="办公 工具" data-name="云文笺 在线文档">
+          <div class="site-top">
+            <span class="avatar" aria-hidden="true">文</span>
+            <div>
+              <h3>云文笺</h3>
+              <span class="host">docs.yunwenjian.cn</span>
+            </div>
+          </div>
+          <p>轻量在线文档与协作表格，无需安装即可发起多人编辑，适合团队共享资料。</p>
+          <div class="site-tags"><span>办公</span><span>工具</span></div>
+          <div class="site-actions">
+            <button class="like-btn" data-base="128">赞 128</button>
+            <button class="save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="设计 工具" data-name="拾色盘 配色工具">
+          <div class="site-top">
+            <span class="avatar a2" aria-hidden="true">色</span>
+            <div>
+              <h3>拾色盘</h3>
+              <span class="host">palette.shi.se</span>
+            </div>
+          </div>
+          <p>从图片提取配色并生成可用色板，支持对比度检测，做页面和海报时很顺手。</p>
+          <div class="site-tags"><span>设计</span><span>工具</span></div>
+          <div class="site-actions">
+            <button class="like-btn" data-base="96">赞 96</button>
+            <button class="save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="阅读" data-name="早读纪 资讯专栏">
+          <div class="site-top">
+            <span class="avatar a3" aria-hidden="true">读</span>
+            <div>
+              <h3>早读纪</h3>
+              <span class="host">read.zaodu.com</span>
+            </div>
+          </div>
+          <p>每天早上推送三篇长文摘要，覆盖城市生活与行业观察，适合通勤时快速浏览。</p>
+          <div class="site-tags"><span>阅读</span></div>
+          <div class="site-actions">
+            <button class="like-btn" data-base="154">赞 154</button>
+            <button class="save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="工具 办公" data-name="量尺 单位换算">
+          <div class="site-top">
+            <span class="avatar a4" aria-hidden="true">量</span>
+            <div>
+              <h3>量尺</h3>
+              <span class="host">convert.liangchi.net</span>
+            </div>
+          </div>
+          <p>长度、重量、面积与货币的快速换算工具，输入即得结果，页面没有多余广告。</p>
+          <div class="site-tags"><span>工具</span><span>办公</span></div>
+          <div class="site-actions">
+            <button class="like-btn" data-base="72">赞 72</button>
+            <button class="save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="设计 阅读" data-name="字里行 字体检索">
+          <div class="site-top">
+            <span class="avatar a5" aria-hidden="true">字</span>
+            <div>
+              <h3>字里行</h3>
+              <span class="host">font.zilihang.cn</span>
+            </div>
+          </div>
+          <p>按使用场景检索可商用字体，附带授权说明与示例排版，设计前查一遍更安心。</p>
+          <div class="site-tags"><span>设计</span><span>阅读</span></div>
+          <div class="site-actions">
+            <button class="like-btn" data-base="88">赞 88</button>
+            <button class="save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-tags="工具 阅读" data-name="页面体检 性能检测">
+          <div class="site-top">
+            <span class="avatar a6" aria-hidden="true">检</span>
+            <div>
+              <h3>页面体检</h3>
+              <span class="host">check.yemiantijian.com</span>
+            </div>
+          </div>
+          <p>输入网址即可获得加载耗时与资源体积报告，并提供可读性优化建议清单。</p>
+          <div class="site-tags"><span>工具</span><span>阅读</span></div>
+          <div class="site-actions">
+            <button class="like-btn" data-base="63">赞 63</button>
+            <button class="save-btn">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的入口，换个关键词试试，比如“文档”或“配色”。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">JOURNAL</span>
+        <h2>导航使用资讯与目录更新</h2>
+        <p>关于豆花网址的收录记录、清理与改版说明，以及一些让上网更省时间的经验笔记。</p>
+      </div>
+      <div class="news-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="桌面上的笔记本电脑与整理好的网址书签界面" loading="lazy">
+          <div class="feature-body">
+            <h3>书签整理的两个小习惯</h3>
+            <p>今天刚把收藏夹清了一遍：先按“最近一个月用过没有”删掉一批，再给剩下的加上场景标签。第二步很关键，标签比文件夹更容易在临时需要时被想起来。豆花网址的标签筛选就是照这个思路做的，点一下“办公”或“工具”，无关的入口会自动收起，视野立刻干净。</p>
+            <p>另一个习惯是给高频入口留固定位置。习惯一旦稳定，找网站的时间就会压缩到两三次呼吸之内——这也是导航站存在的意义，它替你记住位置，你只管用。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-12-18">12-18</time>
+            <div>
+              <h3>目录完成秋季链接复检</h3>
+              <p>本次复检共校验 186 个入口，清理失效链接 9 个，替换域名迁移站点 5 个，分类归属同步调整。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-12-11">12-11</time>
+            <div>
+              <h3>移动端检索体验优化</h3>
+              <p>搜索框在窄屏下改为纵向排列，按钮高度加大，单手操作时更容易点中，输入联想也做了提速。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-12-05">12-05</time>
+            <div>
+              <h3>新增“城市本地”分类</h3>
+              <p>按城市整理的办事与出行入口上线，先在 6 个城市试点，后续按使用反馈逐步扩展覆盖范围。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-27">11-27</time>
+            <div>
+              <h3>关于收录标准的说明更新</h3>
+              <p>明确三条线：页面可正常访问、无明显诱导跳转、内容可读。符合标准的站点才会进入精选列表。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-panel">
+        <div>
+          <h2>关于豆花网址</h2>
+          <p>豆花网址做的是最朴素的事情：把常用网站放在一页里，分类清楚、加载轻快、不打扰你。我们不追求入口数量，而是看重每一个链接是否还活着、是否真的有人用。</p>
+          <p>页面采用流式布局与弹性网格，手机上单列浏览，平板上两列，桌面端铺成三列，图片自动缩放不溢出。收藏与点赞状态保存在本地浏览器里，下次打开依然记得你的选择。</p>
+          <div class="cta-actions">
+            <button class="btn" id="copyLink">复制当前链接</button>
+            <button class="btn ghost" id="shareBtn">分享给同事</button>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>186</b><span>在册入口总数</span></div>
+          <div class="stat"><b>8</b><span>使用场景分类</span></div>
+          <div class="stat"><b>每周</b><span>链接健康复检</span></div>
+          <div class="stat"><b>0.8s</b><span>首页平均加载</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于豆花网址的常见问题</h2>
+        <p>使用中遇到疑问，先看看这些回答；仍有问题可以通过页面底部的方式反馈。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">豆花网址需要注册才能使用吗？</button>
+          <div class="faq-a"><p>不需要。打开即可浏览全部收录入口，搜索与筛选同样无需登录。点赞与收藏会记录在本地浏览器，换设备后不会自动同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把我常用的网站加入目录？</button>
+          <div class="faq-a"><p>在页面底部的反馈入口提交网址与一句话简介，编辑会在下一次复检时评估可访问性与内容质量，符合标准的入口会安排进对应分类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些入口过一段时间就不见了？</button>
+          <div class="faq-a"><p>每周会做一次链接健康复检，连续无法访问、出现异常跳转或内容大幅变更的站点会被移出目录，避免浪费你的点击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">筛选出来的结果能保存吗？</button>
+          <div class="faq-a"><p>目前的标签筛选为即时预览，刷新后会回到“全部”。如需固定常用入口，建议直接使用卡片上的收藏按钮，收藏状态会被保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上显示不正常怎么办？</button>
+          <div class="faq-a"><p>请确认浏览器已更新到较新版本。页面已做移动端优先的响应式处理，若仍出现错位，可通过反馈入口告知设备型号与浏览器版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把豆花网址设为你的浏览器主页</h2>
+          <p>每天打开浏览器就能看到干净的目录，找入口不再翻书签栏。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="reportBtn">提交入口反馈</button>
+          <a class="btn ghost" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>豆花网址</h3>
+        <p>简洁可靠的中文上网导航，按生活、学习、设计与工具等场景整理常用入口，专注把找网站这件事变简单。</p>
+        <p>最后复检时间：2026 年 12 月 24 日</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#categories">分类导航</a></li>
+          <li><a href="#recommend">每日精选</a></li>
+          <li><a href="#news">导航资讯</a></li>
+          <li><a href="#about">关于豆花</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#recommend">按标签筛选入口</a></li>
+          <li><a href="#recommend">收藏常用站点</a></li>
+          <li><a href="#about">复制页面链接</a></li>
+          <li><a href="#faq">查看收录标准</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 豆花网址 · 网址导航与收藏整理 · 内容仅供浏览参考</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var grid=document.getElementById('siteGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.site-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('siteSearch');
+  var searchHint=document.getElementById('searchHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var name=card.getAttribute('data-name')||'';
+      var text=(name+' '+tags+' '+card.textContent).toLowerCase();
+      var okTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var okQuery=(q==='')||text.indexOf(q)>-1;
+      var show=okTag&&okQuery;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show',shown===0);
+    if(q!==''){
+      searchHint.textContent=shown>0?('找到 '+shown+' 个与“'+q+'”相关的入口'):('未找到与“'+q+'”匹配的入口');
+    }else{
+      searchHint.textContent='已收录 186 个常用入口，输入关键词即可在下方筛选。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var q=(searchInput.value||'').trim();
+    if(q) showToast('已按“'+q+'”筛选入口');
+    document.getElementById('recommend').scrollIntoView({behavior:'smooth'});
+  });
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var base=parseInt(btn.getAttribute('data-base'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.textContent=liked?('已赞 '+(base+1)):('赞 '+base);
+      showToast(liked?'已点赞，感谢你的推荐':'已取消点赞');
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入本地收藏':'已取消收藏');
+    }
+  });
+
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'豆花网址',text:'简洁可靠的中文上网导航',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制地址发送给同事');
+    }
+  });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('反馈入口已记录，编辑会在下次复检时评估');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=-1;
+    sections.forEach(function(s,i){
+      if(s&&s.offsetTop<=pos) idx=i;
+    });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
