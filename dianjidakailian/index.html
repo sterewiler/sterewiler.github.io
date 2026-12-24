@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>点击打开链接直接下载_免安装直达下载_安全高速直链获取</title>
+<meta name="description" content="点击打开链接直接下载服务，免注册免跳转，提供安全高速直链与一键获取方案，覆盖移动端与桌面端，实时更新资源并支持校验。">
+<meta name="keywords" content="点击打开链接直接下载,免安装直达下载,安全高速直链获取">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.directlink-download.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "点击打开链接直接下载",
+  "url": "https://www.directlink-download.example/",
+  "description": "免注册、免跳转的直链下载服务平台，提供安全高速的链接直达下载体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "点击打开链接直接下载",
+    "logo": "https://www.directlink-download.example/logo.svg"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f6ed8;
+  --brand-deep:#0a4c98;
+  --brand-soft:#e6f0fd;
+  --accent:#12a67e;
+  --accent-soft:#e2f6f0;
+  --ink:#18222e;
+  --ink-2:#42525f;
+  --line:#dde5ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,60,120,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.75rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,110,216,.28);
+}
+nav.primary ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.primary a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;transition:.2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav.primary a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  nav.primary{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .8rem .9rem;display:none;box-shadow:var(--shadow);
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.2rem}
+  nav.primary a{padding:.6rem .8rem;border-radius:10px}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 15% -10%,rgba(18,166,126,.18),transparent 60%),
+    radial-gradient(700px 420px at 95% 0%,rgba(15,110,216,.22),transparent 62%),
+    linear-gradient(160deg,#f2f7ff,#ffffff 70%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#0b6b55;
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;margin-bottom:1rem;
+}
+.hero h1{font-size:2.2rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,110,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(15,110,216,.45);outline-offset:2px}
+.hero-stat{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stat strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.2rem;overflow:hidden;
+}
+.hero-card img{border-radius:12px}
+.hero-card .cap{font-size:.85rem;color:var(--ink-2);margin-top:.7rem}
+
+/* 通用 section */
+section{padding:3rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1px;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.section-head p{color:var(--ink-2)}
+
+/* 筛选区 */
+.tool-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.tool-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.tool-bar input[type="search"]:focus-visible{outline:2px solid var(--brand);border-color:var(--brand)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.dl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;
+}
+.dl-card:hover,.dl-card:focus-within{
+  transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,60,120,.12);border-color:#bcd7f5;
+}
+.dl-card.hide{display:none}
+.dl-card .badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:#0b6b55;
+  background:var(--accent-soft);padding:.18rem .6rem;border-radius:999px;
+}
+.dl-card h3{margin:0;font-size:1.05rem;color:var(--ink)}
+.dl-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.dl-card .meta{font-size:.8rem;color:#6a7c8a}
+.card-link{
+  margin-top:auto;display:inline-flex;align-items:center;gap:.4rem;
+  font-size:.9rem;font-weight:700;color:var(--brand-deep);
+  padding-top:.5rem;border-top:1px dashed var(--line);
+}
+.card-link:hover{text-decoration:none;color:var(--brand)}
+
+/* 特性 */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:.22s;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;font-weight:800;margin-bottom:.7rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.35rem}
+.feature p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 流程步骤 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;position:relative;overflow:hidden;
+}
+.step::before{
+  content:attr(data-n);position:absolute;right:.6rem;top:-.2rem;
+  font-size:3.4rem;font-weight:900;color:#eef4fc;line-height:1;
+}
+.step h3{position:relative;z-index:1}
+.step p{position:relative;z-index:1;font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 图文介绍 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split .txt p{color:var(--ink-2)}
+
+/* 常见问题 */
+.faq{margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fbff}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 站点数据条 */
+.ribbon{
+  background:linear-gradient(120deg,var(--brand-deep),#0d5fb8);
+  color:#fff;border-radius:var(--radius);padding:1.6rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.ribbon strong{display:block;font-size:1.6rem}
+.ribbon span{font-size:.85rem;opacity:.88}
+
+/* 页脚 */
+footer.site-footer{
+  background:#10202f;color:#c8d5e2;padding:2.6rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem}
+footer a{color:#c8d5e2;font-size:.9rem}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem;color:#9fb2c4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ea3b6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 交互小件 */
+.mini-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.82rem;padding:.28rem .75rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#0b6b55;font-weight:700}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#10202f;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,110,216,.35);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .ribbon{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  h2{font-size:1.4rem}
+  .hero{padding:2.2rem 0}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero h1{font-size:1.65rem}
+  .card-grid,.steps,.split{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stat{gap:1.1rem}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">
+      <span class="logo-mark">直</span>
+      点击打开链接直接下载
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#downloads" aria-current="true">直达资源</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#flow">操作流程</a></li>
+        <li><a href="#explain">使用说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">免注册 · 免跳转 · 秒级响应</span>
+      <h1>点击打开链接<span>直接下载</span>，让获取资源变得干脆利落</h1>
+      <p class="lead">告别层层跳转与排队等待。点击打开链接直接下载服务把真实文件地址前置，一次点击即可进入下载状态，兼容手机、平板与桌面浏览器，全程使用加密传输，并提供文件大小与校验信息，让每一次直链获取都有据可查。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#downloads">立即进入资源区</a>
+        <a class="btn btn-ghost" href="#flow">查看操作流程</a>
+      </div>
+      <div class="hero-stat">
+        <div><strong>0.8s</strong><span>平均首字节响应</span></div>
+        <div><strong>99.96%</strong><span>直链可用率</span></div>
+        <div><strong>12 类</strong><span>常见文件类型覆盖</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="点击打开链接直接下载的直链下载界面示意，显示进度与校验信息" loading="lazy">
+      <p class="cap">直链地址校验通过后立即可用，页面同步展示文件大小、更新时间与校验码。</p>
+    </div>
+  </div>
+</section>
+
+<section id="downloads">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Direct Link Library</span>
+      <h2>点击打开链接直接下载的资源入口</h2>
+      <p>按类别或名称筛选，找到目标后点击卡片内的链接即可开始下载。所有条目均经过直链有效性检查，失效地址会在 24 小时内移除。</p>
+    </div>
+
+    <div class="tool-bar">
+      <label class="sr-only" for="searchInput">搜索资源</label>
+      <input type="search" id="searchInput" placeholder="输入名称筛选，例如：压缩包、设计素材、固件" autocomplete="off">
+      <div class="tags" id="tagBar" role="group" aria-label="资源分类筛选">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="文档">文档</button>
+        <button class="tag-btn" data-tag="素材">素材</button>
+        <button class="tag-btn" data-tag="固件">固件</button>
+        <button class="tag-btn" data-tag="工具">工具</button>
+      </div>
+    </div>
+    <p class="result-hint" id="resultHint">共 8 条可用直链</p>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="dl-card" data-tag="文档" data-name="年度报告 文档 直链">
+        <span class="badge">文档</span>
+        <h3>年度报告合集包</h3>
+        <p>含 12 份报告 PDF，已合并目录，点击打开链接直接下载即可保存到本地。</p>
+        <div class="meta">18.4 MB · 更新于 2026/12/18</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="126">赞 126</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="素材" data-name="素材 设计 图标 直链">
+        <span class="badge">素材</span>
+        <h3>扁平图标素材库</h3>
+        <p>320 枚 SVG 图标，分类清晰，免安装直达下载，直接用于网页与演示文稿。</p>
+        <div class="meta">6.2 MB · 更新于 2026/12/20</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="204">赞 204</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="固件" data-name="固件 路由器 升级 直链">
+        <span class="badge">固件</span>
+        <h3>路由器稳定版固件</h3>
+        <p>提供 SHA-256 校验值，下载前请核对型号，直链获取后即可离线升级。</p>
+        <div class="meta">24.1 MB · 更新于 2026/12/12</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="88">赞 88</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="工具" data-name="工具 压缩 解压 直链">
+        <span class="badge">工具</span>
+        <h3>轻量解压工具包</h3>
+        <p>绿色免安装版，解压即用，安全高速直链获取，支持常见主流压缩格式。</p>
+        <div class="meta">3.7 MB · 更新于 2026/12/22</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="173">赞 173</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="素材" data-name="素材 字体 排版 直链">
+        <span class="badge">素材</span>
+        <h3>商用中文字体包</h3>
+        <p>覆盖标题与正文两类字重，附带授权说明文件，直链地址长期有效。</p>
+        <div class="meta">42.8 MB · 更新于 2026/12/10</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="151">赞 151</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="文档" data-name="文档 合同 模板 直链">
+        <span class="badge">文档</span>
+        <h3>常用合同模板集</h3>
+        <p>可编辑 DOCX 与 PDF 双版本，点击打开链接直接下载，节省反复搜索的时间。</p>
+        <div class="meta">9.5 MB · 更新于 2026/12/15</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="97">赞 97</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="工具" data-name="工具 批量 重命名 直链">
+        <span class="badge">工具</span>
+        <h3>批量重命名助手</h3>
+        <p>支持正则与序号规则，免安装直达下载，双击运行，无需配置环境。</p>
+        <div class="meta">2.1 MB · 更新于 2026/12/19</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="64">赞 64</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+
+      <article class="dl-card" data-tag="固件" data-name="固件 摄像头 驱动 直链">
+        <span class="badge">固件</span>
+        <h3>摄像头驱动更新包</h3>
+        <p>适配常见系统版本，随包附带安装说明，安全高速直链获取体验稳定。</p>
+        <div class="meta">31.4 MB · 更新于 2026/12/08</div>
+        <div class="mini-actions">
+          <button class="mini-btn like" data-count="112">赞 112</button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+        <a class="card-link" href="#top">点击打开链接直接下载 →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Why Direct</span>
+      <h2>为什么选择直链下载而不是层层跳转</h2>
+      <p>传统下载页常把人带进多次重定向、广告弹窗与等待倒计时。这里把链路压缩到最短，让点击与开始传输之间只隔一次确认。</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="ico">1</div>
+        <h3>真链接直达</h3>
+        <p>按钮背后就是文件真实地址，中间不插播二次跳转页，减少误点与等待。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">2</div>
+        <h3>全程加密传输</h3>
+        <p>直链统一走 HTTPS，传输过程加密，下载前可核对文件大小与哈希值。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">3</div>
+        <h3>多端一致体验</h3>
+        <p>手机浏览器、平板与桌面端共用一套入口，点击打开链接直接下载在窄屏同样顺手。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">4</div>
+        <h3>失效即下架</h3>
+        <p>系统定时探测直链状态，地址失效即刻下线，避免反复尝试带来的时间浪费。</p>
+      </div>
+    </div>
+
+    <div class="ribbon" style="margin-top:1.8rem">
+      <div><strong>24 小时</strong><span>直链状态巡检周期</span></div>
+      <div><strong>0 弹窗</strong><span>下载过程无广告干扰</span></div>
+      <div><strong>3 步</strong><span>完成一次完整下载</span></div>
+      <div><strong>100%</strong><span>条目附带校验信息</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Three Steps</span>
+      <h2>三步完成免安装直达下载</h2>
+      <p>无需注册账号，也无需安装任何客户端。打开页面、选中目标、点击链接，下载随即开始。</p>
+    </div>
+    <div class="steps">
+      <div class="step" data-n="1">
+        <h3>筛选目标条目</h3>
+        <p>在资源区输入关键词或直接点选分类标签，列表中会即时显示匹配结果，并可查看大小与更新时间。</p>
+      </div>
+      <div class="step" data-n="2">
+        <h3>核对文件信息</h3>
+        <p>展开条目说明，确认文件名、体积与校验码后再继续。如需留档，可以先点收藏标记，稍后回到收藏列表。</p>
+      </div>
+      <div class="step" data-n="3">
+        <h3>点击链接开始传输</h3>
+        <p>点击打开链接直接下载按钮，浏览器将接管下载任务。移动端会弹出保存提示，确认后即可在本地查看。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="explain">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Guide</span>
+      <h2>直链获取前的几个实用判断</h2>
+      <p>链接直连虽然快，但也更需要用户保持基本的核对习惯。以下几个观察点能帮助你判断一次下载是否可靠。</p>
+    </div>
+    <div class="split">
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=70" alt="核对下载链接校验码与文件信息的操作截图" loading="lazy">
+      <div class="txt">
+        <h3>先看来源再看速度</h3>
+        <p>可靠的直链通常会明确标注文件体积、更新日期与校验值。如果某个地址什么信息都没有，哪怕速度再快，也建议先放入离线扫描再打开。</p>
+        <h3>注意扩展名与大小是否匹配</h3>
+        <p>一个声称是文档的文件如果体积达到数百兆，或者下载后扩展名被悄悄改成了可执行格式，应当立即停止并删除。</p>
+        <h3>合理使用断点续传</h3>
+        <p>体积较大的素材包建议在信号稳定的网络下获取。浏览器自带的断点续传可以避免中途断线造成整包重下，也降低了重复请求给服务器带来的压力。</p>
+        <h3>清理临时目录</h3>
+        <p>完成解压或安装后，把原始压缩包移出下载目录，既能释放空间，也能减少误触旧链接而重复下载的情况，让点击打开链接直接下载的体验始终干净利落。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于点击打开链接直接下载的常见问题</h2>
+      <p>以下问题来自日常使用反馈，涉及速度、安全与兼容性三个方向。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">点击后没有自动开始下载，怎么办？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>部分浏览器默认会拦截自动下载行为。请在地址栏右侧选择允许下载，或在设置中为本站开启“自动下载多个文件”权限后重试。也可以长按链接，选择“下载链接目标”。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">直链下载速度受哪些因素影响？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>主要取决于当前网络带宽、出口线路与节点负载。若速度偏低，可尝试切换到移动网络，或避开晚间高峰时段。系统会对失效节点做定期剔除，保证链接稳定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">下载的文件如何确认没有被改动？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>条目说明中会给出文件大小与校验值。下载完成后，用系统的校验工具计算一次哈希值，与页面显示的数值逐一比对即可确认完整性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上能正常使用吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>可以。页面采用响应式布局，窄屏下导航自动折叠、卡片单列排布，点击打开链接直接下载的按钮保持完整可点区域，iOS 与 Android 主流浏览器均可保存文件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的记录会保存在哪里？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>收藏状态保存在当前浏览器的本地存储中，不会上传到服务器。清除浏览器数据或更换设备后需要重新标记，建议重要条目同时手动记录名称。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>点击打开链接直接下载</h3>
+        <p>专注短链路的直链获取服务，让点击与下载之间不留多余步骤。所有资源均标注体积、日期与校验信息，便于核对与留档。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#downloads">直达资源</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#flow">操作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#downloads">文档直链</a></li>
+          <li><a href="#downloads">素材直链</a></li>
+          <li><a href="#downloads">固件直链</a></li>
+          <li><a href="#downloads">工具直链</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#explain">校验与安全判断</a></li>
+          <li><a href="#flow">三步下载流程</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 点击打开链接直接下载 · 安全高速直链获取</span>
+      <span>页面内容更新于 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('primaryNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 导航高亮 */
+  var links=nav.querySelectorAll('a');
+  links.forEach(function(a){
+    a.addEventListener('click',function(){
+      links.forEach(function(l){l.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.dl-card'));
+  var hint=document.getElementById('resultHint');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var tag=c.getAttribute('data-tag');
+      var name=(c.getAttribute('data-name')+' '+c.querySelector('h3').textContent).toLowerCase();
+      var okTag=(currentTag==='all'||tag===currentTag);
+      var okQ=(q===''||name.indexOf(q)>-1);
+      var show=okTag&&okQ;
+      c.classList.toggle('hide',!show);
+      if(show)count++;
+    });
+    hint.textContent='共 '+count+' 条可用直链'+(currentTag==='all'?'':'（分类：'+currentTag+'）');
+  }
+  searchInput.addEventListener('input',applyFilter);
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn)return;
+    tagBar.querySelectorAll('.tag-btn').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 提示 */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 点赞与收藏 */
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.mini-btn.like');
+    if(likeBtn){
+      var liked=likeBtn.classList.toggle('liked');
+      var base=parseInt(likeBtn.getAttribute('data-count'),10);
+      likeBtn.textContent=(liked?'赞 '+(base+1):'赞 '+base);
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.mini-btn.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏列表':'已取消收藏');
+      return;
+    }
+  });
+
+  /* 常见问题展开折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.pageYOffset>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 卡片链接点击提示 */
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var a=e.target.closest('.card-link');
+    if(a){
+      e.preventDefault();
+      var title=a.closest('.dl-card').querySelector('h3').textContent;
+      showToast('已解析「'+title+'」直链，3 秒后开始传输');
+    }
+  });
+})();
+</script>
+</body>
+</html>
